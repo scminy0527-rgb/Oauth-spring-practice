@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE configuration PUBLIC "-//mybatis.org//DTD Config 3.0/EN" "http://mybatis.org/dtd/mybatis-3-config.dtd">
+<configuration>
+
+    <settings>
+        <setting name="jdbcTypeForNull" value="NULL" />
+    </settings>
+
+    <typeAliases>
+        <!--VO alias 붙이기-->
+        <typeAlias type="com.app.oauth_pr.domain.vo.MemberVO" alias="MemberVO"/>
+        <typeAlias type="com.app.oauth_pr.domain.vo.SocialMemberVO" alias="SocialMemberVO"/>
+
+        <!-- DTO 만들기 -->
+        <typeAlias type="com.app.oauth_pr.domain.dto.MemberDTO" alias="MemberDTO"/>
+        <typeAlias type="com.app.oauth_pr.domain.dto.MemberJoinRequestDTO" alias="MemberJoinRequestDTO"/>
+        <typeAlias type="com.app.oauth_pr.domain.dto.MemberLoginRequestDTO" alias="MemberLoginRequestDTO"/>
+        <typeAlias type="com.app.oauth_pr.domain.dto.MemberResponseDTO" alias="MemberResponseDTO"/>
+
+    </typeAliases>
+</configuration>
